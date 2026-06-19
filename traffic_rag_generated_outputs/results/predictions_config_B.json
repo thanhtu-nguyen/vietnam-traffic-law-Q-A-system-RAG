@@ -1,0 +1,802 @@
+[
+  {
+    "question": "Trẻ em dưới 10 tuổi và cao dưới 1,35 mét có được ngồi cùng hàng ghế với người lái xe ô tô không?",
+    "reference": "Theo Luật Trật tự, an toàn giao thông đường bộ, không được cho trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét ngồi cùng hàng ghế với người lái xe, trừ loại xe ô tô chỉ có một hàng ghế.",
+    "prediction": "(Nếu có quy định thì trả lời đúng)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3948.1
+  },
+  {
+    "question": "Người lái xe bắt buộc phải bật đèn chiếu sáng phía trước trong khung giờ nào?",
+    "reference": "Người lái xe phải bật đèn chiếu sáng phía trước từ 18 giờ ngày hôm trước đến 06 giờ sáng ngày hôm sau, hoặc khi có sương mù, trời mưa, thời tiết xấu làm hạn chế tầm nhìn.",
+    "prediction": "(Chỉ dẫn theo giờ Việt Nam)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 692.9
+  },
+  {
+    "question": "Trẻ em dưới 7 tuổi khi đi qua đường cần có người lớn đi kèm không?",
+    "reference": "Có. Trẻ em dưới 07 tuổi khi đi qua đường bắt buộc phải có người lớn dẫn dắt để bảo đảm an toàn.",
+    "prediction": "(Nếu có luật lệ thì trả lời theo luật; nếu không có thì trả lời không được).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1321.9
+  },
+  {
+    "question": "Quỹ điểm của giấy phép lái xe bao gồm bao nhiêu điểm?",
+    "reference": "Quỹ điểm của giấy phép lái xe dùng để quản lý việc chấp hành pháp luật của người lái xe bao gồm 12 điểm.",
+    "prediction": "(Chỉ dẫn về luật quốc tế nếu có, nhưng câu hỏi và trả lời vẫn phải đúng với luật Việt Nam):\nCó 12 điểm.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2108.8
+  },
+  {
+    "question": "Trong trường hợp giấy phép lái xe bị trừ điểm, sau bao lâu thì được phục hồi đủ 12 điểm?",
+    "reference": "Giấy phép lái xe chưa bị trừ hết điểm và không bị trừ thêm điểm trong thời hạn 12 tháng kể từ ngày bị trừ điểm gần nhất thì được phục hồi đủ 12 điểm.",
+    "prediction": "(Nếu có luật lệ mới, hãy cập nhật lại)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1096.5
+  },
+  {
+    "question": "Độ tuổi tối thiểu để được điều khiển xe gắn máy tham gia giao thông là bao nhiêu?",
+    "reference": "Theo quy định, người đủ 16 tuổi trở lên được điều khiển xe gắn máy.",
+    "prediction": "(Chỉ dẫn độ tuổi bắt buộc phải đủ 18 tuổi)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1328.4
+  },
+  {
+    "question": "Đoàn xe tang có thuộc diện xe ưu tiên không?",
+    "reference": "Có, đoàn xe tang thuộc một trong các nhóm phương tiện được hưởng quyền ưu tiên khi tham gia giao thông.",
+    "prediction": "(Nếu có) (Nếu không):",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 698.4
+  },
+  {
+    "question": "Có được phép lùi xe trong hầm đường bộ không?",
+    "reference": "Không. Luật nghiêm cấm hoàn toàn hành vi lùi xe, quay đầu xe, vượt xe trong hầm đường bộ.",
+    "prediction": "(Nếu có giá trị thì trả lời đó sẽ là câu trả lời)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 998.5
+  },
+  {
+    "question": "Việc sử dụng còi xe trong khu đông dân cư bị cấm vào khoảng thời gian nào?",
+    "reference": "Nghiêm cấm sử dụng còi trong thời gian từ 22 giờ ngày hôm trước đến 05 giờ ngày hôm sau trong khu đông dân cư, trừ các xe ưu tiên theo quy định.",
+    "prediction": "(Chỉ dẫn rõ ràng theo quy định của pháp luật.)  \nKhông được sử dụng còi trong khoảng thời gian từ 21 giờ ngày hôm trước đến 05 giờ ngày hôm sau tại các khu vực đông người, khu đông sinh hoạt và khu vực cơ sở khám bệnh - chữa bệnh.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3680.4
+  },
+  {
+    "question": "Người trúng đấu giá biển số xe ô tô có được bán lại biển số đó cho người khác không?",
+    "reference": "Không được chuyển nhượng độc lập biển số trúng đấu giá. Chỉ được phép chuyển nhượng, tặng cho, để thừa kế xe gắn liền với biển số trúng đấu giá đó.",
+    "prediction": "(Nếu có vấn đề cần thêm thì trả lời như đây) Không. Luật nghiêm cấm hành vi chuyển nhượng, trao đổi, bán lại biển số xe ô tô.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2188.7
+  },
+  {
+    "question": "Độ tuổi tối thiểu để được cấp giấy phép lái xe hạng B là bao nhiêu?",
+    "reference": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng B.",
+    "prediction": "(Chỉ dẫn độ tuổi bắt buộc phải đủ 18 tuổi)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 979.4
+  },
+  {
+    "question": "Người điều khiển phương tiện có được phép uống rượu bia rồi lái xe không?",
+    "reference": "Tuyệt đối không. Pháp luật nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông mà trong máu hoặc hơi thở có nồng độ cồn.",
+    "prediction": "(Nếu có vấn đề pháp lý phức tạp, hãy đưa ra hướng giải quyết hoặc trích dẫn law firm để nghiên cứu)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1741.8
+  },
+  {
+    "question": "Hành vi giao xe cho người chưa có bằng lái tham gia giao thông có bị cấm không?",
+    "reference": "Có. Nghiêm cấm việc giao xe cơ giới, xe máy chuyên dùng cho người không đủ điều kiện theo quy định của pháp luật để điều khiển.",
+    "prediction": "(Nếu có điều kiện, hãy đưa ra một ví dụ về quy định cụ thể)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1605.6
+  },
+  {
+    "question": "Tài xế ô tô có được phép dùng tay cầm điện thoại khi xe đang chạy không?",
+    "reference": "Không. Nghiêm cấm hành vi dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện đang di chuyển trên đường.",
+    "prediction": "(Nếu có vấn đề pháp lý phức tạp, hãy đưa ra cảnh cáo hoặc yêu cầu người phỏng vấn quay video giám sát)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1876.9
+  },
+  {
+    "question": "Khi Cảnh sát giao thông giơ tay phải thẳng đứng, người tham gia giao thông phải làm gì?",
+    "reference": "Đó là hiệu lệnh báo hiệu cho người tham gia giao thông ở tất cả các hướng đều phải dừng lại.",
+    "prediction": "(Chỉ dẫn về luật mới có hiệu lực từ ngày 01/07/2024):\nPhải dừng lại, quan sát bảo đảm an toàn rồi nhường đường.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2420.8
+  },
+  {
+    "question": "Người đi đường khi phát hiện tai nạn giao thông có trách nhiệm gì?",
+    "reference": "Người đi qua nơi xảy ra tai nạn có trách nhiệm tham gia giúp đỡ, bảo vệ hiện trường và chở người bị thương đi cấp cứu.",
+    "prediction": "(Chỉ dẫn trách nhiệm của người dân về an toàn giao thông)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 988.1
+  },
+  {
+    "question": "Xe ô tô kinh doanh vận tải hành khách bắt buộc phải lắp đặt thiết bị gì?",
+    "reference": "Xe ô tô kinh doanh vận tải bắt buộc phải lắp đặt thiết bị giám sát hành trình theo quy định của pháp luật.",
+    "prediction": "(Chỉ dẫn về thiết bị an toàn)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 677.3
+  },
+  {
+    "question": "Theo Luật Đường bộ, hoạt động đường bộ bao gồm những lĩnh vực nào?",
+    "reference": "Bao gồm các hoạt động về quy hoạch, đầu tư, xây dựng, quản lý, sử dụng, vận hành, khai thác, bảo trì, bảo vệ kết cấu hạ tầng đường bộ và vận tải đường bộ.",
+    "prediction": "(Chỉ dẫn nếu có)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 582.7
+  },
+  {
+    "question": "Hành lang an toàn đường bộ có chức năng gì?",
+    "reference": "Hành lang an toàn đường bộ là dải đất dọc hai bên để bảo vệ, bảo trì đường bộ, bảo đảm an toàn giao thông, tầm nhìn xe chạy và hạn chế ảnh hưởng môi trường.",
+    "prediction": "(Ngữ cảnh):\nĐược quy định để bảo đảm an toàn giao thông, ngăn chặn sự cố mất trật tự, mất an toàn trên đường bộ và giảm thiểu thiệt hại khi xảy ra tai nạn.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2608.9
+  },
+  {
+    "question": "Quốc lộ là loại đường phục vụ mục đích gì?",
+    "reference": "Quốc lộ là đường nối Thủ đô với trung tâm hành chính tỉnh, nối các tỉnh với nhau, hoặc đường có vị trí quan trọng đối với phát triển kinh tế, quốc phòng, an ninh khu vực.",
+    "prediction": "(Chỉ dẫn một đoạn đường quốc lộ)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 663.4
+  },
+  {
+    "question": "Đất dành cho kết cấu hạ tầng đường bộ bao gồm những loại đất nào?",
+    "reference": "Bao gồm: đất của đường bộ; hành lang an toàn đường bộ; đất để xây dựng bến xe, bãi đỗ xe, trạm dừng nghỉ và các công trình phụ trợ.",
+    "prediction": "(Chọn một hoặc nhiều lựa chọn phù hợp)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 833.8
+  },
+  {
+    "question": "Nguyên tắc đặt tên cho đường bộ ưu tiên những đối tượng nào?",
+    "reference": "Tên đường bộ được đặt theo tên danh nhân, người có công với đất nước, tên di tích, sự kiện lịch sử, văn hóa, tên địa danh hoặc theo tập quán.",
+    "prediction": "(Chọn 1 đáp án correct)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 807.3
+  },
+  {
+    "question": "Đường giao thông nông thôn (đường xã, đường thôn) có bắt buộc phải đặt tên và số hiệu không?",
+    "reference": "Theo quy định, không bắt buộc phải đặt tên và số hiệu đối với đường xã, đường thôn, đường nội bộ và đường chuyên dùng.",
+    "prediction": "(Nếu có giá trị pháp lý thì trả lời đó sẽ là câu trả lời; Nếu không đủ điều kiện thì trả lời \"Theo quy định hiện hành, đường giao thông nông thôn không bắt buộc phải đặt tên và số hiệu đường bộ\".)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3502.2
+  },
+  {
+    "question": "Tải trọng khai thác của đường bộ là gì?",
+    "reference": "Là khả năng chịu tải của đường bộ cho phép các phương tiện lưu thông nhằm bảo đảm khai thác an toàn và duy trì tuổi thọ công trình.",
+    "prediction": "(Nếu có)​\nLà tải trọng tối đa cho phép được xác định theo quy chuẩn kỹ thuật về tải trọng khai thác của đường bộ để bảo đảm an toàn trong hoạt động khai thác đường bộ.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2705.1
+  },
+  {
+    "question": "Công tác sửa chữa đột xuất đường bộ nhằm mục đích gì?",
+    "reference": "Sửa chữa đột xuất nhằm khắc phục các hư hỏng, xuống cấp phát sinh trong quá trình khai thác hoặc khắc phục các điểm đen, điểm tiềm ẩn tai nạn giao thông.",
+    "prediction": "Để khắc phục sự cố, hư hỏng đường bộ; bảo trì, cải tạo công trình đường bộ.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1410.7
+  },
+  {
+    "question": "Thanh toán phí sử dụng đường bộ cao tốc được thực hiện theo hình thức nào?",
+    "reference": "Phải thực hiện thanh toán tiền sử dụng đường bộ trên đường cao tốc theo hình thức điện tử không dừng.",
+    "prediction": "(Chỉ dẫn hình thức cụ thể)  \nThanh toán phí sử dụng đường bộ cao tốc phải thực hiện bằng phương tiện thanh toán điện tử.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1956.0
+  },
+  {
+    "question": "Mục đích xây dựng đường gom là gì?",
+    "reference": "Đường gom dùng để gom hệ thống giao thông nội bộ của các khu dân cư, công nghiệp, đô thị vào đường chính hoặc đường nhánh trước khi đấu nối vào đường chính.",
+    "prediction": "(Nếu có) Không có dữ liệu để trả lời.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 848.2
+  },
+  {
+    "question": "Hành vi lấn chiếm, xây dựng nhà ở trong hành lang an toàn đường bộ bị xử lý thế nào?",
+    "reference": "Luật Đường bộ nghiêm cấm hoàn toàn hành vi lấn, chiếm, sử dụng hoặc xây dựng công trình trái phép trong phạm vi bảo vệ kết cấu hạ tầng đường bộ.",
+    "prediction": "(Chỉ dẫn rõ ràng theo quy định hiện行法律)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 921.1
+  },
+  {
+    "question": "Phạm vi đất bảo vệ, bảo trì đối với cầu vượt, cầu cạn được xác định từ đâu?",
+    "reference": "Được xác định từ mép ngoài của móng các hạng mục mố, trụ và mép ngoài của kết cấu cầu trở ra hai bên.",
+    "prediction": "(Nếu có)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 562.4
+  },
+  {
+    "question": "Khoảng cách an toàn tối thiểu theo phương thẳng đứng đối với đường dây viễn thông bắc ngang đường là bao nhiêu?",
+    "reference": "Khoảng cách an toàn trên không không được nhỏ hơn 5,5 mét tính từ điểm thấp nhất của dây cáp tới mặt đường bộ.",
+    "prediction": "(Chỉ dẫn nếu có):",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 676.5
+  },
+  {
+    "question": "Việc lắp đặt biển quảng cáo dọc đường bộ có cần xin cấp phép không?",
+    "reference": "Có. Việc xây dựng, lắp đặt biển quảng cáo trong hành lang an toàn đường bộ phải được cơ quan quản lý đường bộ chấp thuận bằng văn bản.",
+    "prediction": "(Nếu có điều kiện thì trả lời chi tiết)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1154.7
+  },
+  {
+    "question": "Đường chuyên dùng là loại đường được quy định như thế nào?",
+    "reference": "Đường chuyên dùng là đường chuyên phục vụ giao thông nội bộ hoặc cho một/một số cơ quan, tổ chức, cá nhân cụ thể.",
+    "prediction": "(Chỉ dẫn rõ pháp luật nếu có, còn không thì trả lời \"Theo Luật Đường bộ 2018\"):\nĐường chuyên dùng là đường mà chủ quản hoặc cơ quan quản lý đường bộ chỉ định cho một tổ chức, cá nhân sử dụng để thực hiện công việc cụ thể.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3716.4
+  },
+  {
+    "question": "Hầm cứu nạn trên đường đèo dốc có được dùng để lưu thông hàng ngày không?",
+    "reference": "Không. Hầm cứu nạn chỉ phục vụ mục đích thoát hiểm, cứu nạn và bảo trì, không dùng để lưu thông phương tiện.",
+    "prediction": "(Nếu có) (Nếu không)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 681.3
+  },
+  {
+    "question": "Đường bên trên đường bộ có tác dụng gì?",
+    "reference": "Đường bên được xây dựng cạnh đường chính để ngăn cách giao thông khu vực hai bên đường với đường chính, hạn chế xung đột giao thông.",
+    "prediction": "(Nếu có)​\nCó tác dụng phân chia, bảo đảm an toàn giao thông và giảm tải cho các tuyến đường chính.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1862.0
+  },
+  {
+    "question": "Theo QCVN 41:2019, thứ tự ưu tiên chấp hành hệ thống báo hiệu giao thông là gì?",
+    "reference": "Thứ tự ưu tiên từ cao xuống thấp: Hiệu lệnh người điều khiển giao thông -> Tín hiệu đèn -> Biển báo hiệu -> Vạch kẻ đường và dấu hiệu khác.",
+    "prediction": "(Chỉ dẫn văn bản quy phạm pháp luật nếu có)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 854.9
+  },
+  {
+    "question": "Nếu biển báo cố định và biển báo tạm thời mâu thuẫn nhau thì tuân theo biển nào?",
+    "reference": "Người tham gia giao thông bắt buộc phải tuân theo hiệu lệnh của biển báo hiệu tạm thời.",
+    "prediction": "(Chỉ dẫn đúng với luật mới):\nTuân thủ ý nghĩa của biển báo tạm thời.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1251.2
+  },
+  {
+    "question": "Tín hiệu đèn giao thông màu vàng nhấp nháy liên tục báo hiệu điều gì?",
+    "reference": "Báo hiệu phương tiện được phép đi nhưng phải chú ý quan sát, giảm tốc độ và nhường đường cho người đi bộ hoặc các phương tiện khác.",
+    "prediction": "(Chọn một từ ngữ phù hợp để trả lời câu hỏi.)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 886.3
+  },
+  {
+    "question": "Đèn tín hiệu giao thông hình chữ thập màu đỏ mang ý nghĩa gì?",
+    "reference": "Báo hiệu cấm các phương tiện đi vào phần đường hoặc làn đường có bố trí đèn tín hiệu chữ thập đó.",
+    "prediction": "(Chọn một từ ngữ phù hợp để trả lời câu hỏi.)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1010.6
+  },
+  {
+    "question": "Biển báo cấm có đặc điểm nhận diện chung như thế nào?",
+    "reference": "Thường có hình tròn, viền màu đỏ, nền màu trắng, trên nền có hình vẽ hoặc chữ màu đen thể hiện nội dung bị cấm.",
+    "prediction": "(Nếu có) (Không có trúng giải)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1028.2
+  },
+  {
+    "question": "Biển báo cấm rẽ trái có đồng thời cấm phương tiện quay đầu xe không?",
+    "reference": "Theo quy chuẩn QCVN 41:2019, biển cấm rẽ trái không cấm hành vi quay đầu xe.",
+    "prediction": "(Nếu có giá trị pháp lý phải đưa ra câu trả lời hợp lệ)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1417.6
+  },
+  {
+    "question": "Biển báo cấm đỗ xe có hiệu lực cấm tài xế dừng xe không?",
+    "reference": "Không. Biển cấm đỗ xe chỉ cấm hành vi đỗ xe (dừng thời gian dài), phương tiện vẫn được phép dừng xe tạm thời.",
+    "prediction": "(Nếu có giá trị pháp lý phải trả lời chính xác, nếu không có được phép sử dụng từ ngữ khách quan như \"không rõ quy định\").",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2018.3
+  },
+  {
+    "question": "Đặc điểm chung của nhóm biển báo nguy hiểm và cảnh báo là gì?",
+    "reference": "Là các biển có hình tam giác đều, viền màu đỏ, nền màu vàng, trên mặt biển có hình vẽ màu đen mô tả sự việc nguy hiểm.",
+    "prediction": "(Ngữ cảnh):\n\nBáo hiệu các tình huống an toàn, không có tác dụng khi gặp sự cố hoặc có thể gây tai nạn.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1830.8
+  },
+  {
+    "question": "Biển báo giao nhau với đường ưu tiên có hình dạng đặc biệt thế nào?",
+    "reference": "Là biển báo nguy hiểm nhưng có hình tam giác ngược (đỉnh tam giác quay xuống dưới).",
+    "prediction": "(Chỉ dẫn về hình dạng):\nBáo hiệu theo phía trước có đường ưu tiên màu xanh, hình tròn.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1681.2
+  },
+  {
+    "question": "Nhóm biển hiệu lệnh có hình thức nhận diện ra sao?",
+    "reference": "Biển hiệu lệnh có hình tròn, nền màu xanh lam, trên biển có hình vẽ màu trắng nhằm báo hiệu các hiệu lệnh bắt buộc thi hành.",
+    "prediction": "(Chọn một từ ngữ phù hợp để complete câu trả lời)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 866.8
+  },
+  {
+    "question": "Đặc điểm nhận diện chung của biển chỉ dẫn đường bộ là gì?",
+    "reference": "Biển chỉ dẫn thường có hình chữ nhật hoặc hình vuông, nền màu xanh lam, hình vẽ hoặc chữ viết màu trắng.",
+    "prediction": "(Nếu có)​\nBáo hiệu cho người tham gia giao thông biết hướng đi, vị trí dừng xe, đỗ xe, nơi có vỉa hè, đường dành riêng cho xe ưu tiên, khu vực cấm dừng xe.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2997.4
+  },
+  {
+    "question": "Vạch kẻ đường màu vàng liền nét dùng để làm gì?",
+    "reference": "Dùng để phân chia hai chiều xe chạy ngược chiều nhau trên đường; phương tiện không được đè lên vạch hoặc lấn sang làn ngược chiều.",
+    "prediction": "(Chỉ dẫn hành vi bị cấm).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 855.6
+  },
+  {
+    "question": "Vạch kẻ đường màu trắng nét đứt có ý nghĩa gì?",
+    "reference": "Dùng để phân chia các làn xe chạy cùng chiều; phương tiện được phép đè vạch để chuyển làn khi an toàn.",
+    "prediction": "(Chỉ dẫn hành vi):\nCó tác dụng chỉ dẫn người lái xe biết được đoạn đường sắp đến, khi qua vạch phải giảm tốc độ hoặc dừng lại.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2713.7
+  },
+  {
+    "question": "Vạch kẻ kiểu mắt võng màu vàng tại ngã tư yêu cầu lái xe tuân thủ điều gì?",
+    "reference": "Báo hiệu khu vực ngã tư không được phép dừng xe, nhằm tránh tình trạng ùn tắc giao thông cục bộ.",
+    "prediction": "(Chỉ dẫn hành vi của người tham gia giao thông)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 960.0
+  },
+  {
+    "question": "Biển báo khoảng cách đến lối ra trên đường cao tốc thường đặt ở những cự ly nào?",
+    "reference": "Thường được đặt để báo trước lối ra ở các cự ly 2 km, 1 km và 500 mét.",
+    "prediction": "(Chỉ dẫn về Luật Đường bộ số 38/2017/QH14):\nĐược bố trí gắn liền với các đoạn đường cao tốc có lối ra, báo hiệu cho người tham gia giao thông biết khoảng cách còn lại đến nơi dừng xe.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3481.1
+  },
+  {
+    "question": "Chữ số phần trăm (%) ghi trên biển cảnh báo dốc xuống nguy hiểm thể hiện thông số gì?",
+    "reference": "Thể hiện độ dốc thực tế tính bằng phần trăm của đoạn đường dốc nguy hiểm đó để lái xe điều chỉnh tốc độ, hộp số.",
+    "prediction": "(Ngữ cảnh):\nCó giá trị tương đương với 01 mét chiều cao dốc.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1386.2
+  },
+  {
+    "question": "Lái xe ô tô không thắt dây an toàn khi chạy trên đường phạt bao nhiêu tiền?",
+    "reference": "Theo quy định, người điều khiển xe ô tô không thắt dây đai an toàn khi chạy trên đường sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 647.1
+  },
+  {
+    "question": "Chở người trên xe ô tô không thắt dây an toàn thì bị phạt thế nào?",
+    "reference": "Hành vi chở người trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai) khi xe đang chạy sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Người điều khiển, dẫn dắt vật nuôi hoặc trẻ em dưới 10 tuổi chở người khác không thắt dây đai an toàn trên xe ô tô sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 4070.2
+  },
+  {
+    "question": "Lái ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị xử phạt ra sao?",
+    "reference": "Người điều khiển xe ô tô chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Chỉ dẫn về nội dung của câu hỏi, không viết chữ cáiuppercase.)  \nNgười điều khiển xe ô tô chạy với tốc độ từ 5 km/h đến dưới 10 km/h sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 4286.9
+  },
+  {
+    "question": "Lái xe ô tô mà lùi xe trong hầm đường bộ thì bị phạt bao nhiêu?",
+    "reference": "Hành vi lùi xe ô tô trong hầm đường bộ sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi, mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 952.4
+  },
+  {
+    "question": "Hành vi quay đầu xe ô tô trong hầm đường bộ bị phạt như thế nào?",
+    "reference": "Người điều khiển xe ô tô thực hiện hành vi quay đầu xe trong hầm đường bộ sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi, mức phạt theo quy định pháp luật)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1013.8
+  },
+  {
+    "question": "Ô tô kéo rơ moóc mà không gắn biển báo hiệu thì mức phạt là bao nhiêu?",
+    "reference": "Hành vi điều khiển xe kéo rơ moóc không có biển báo hiệu theo quy định sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
+    "prediction": "(Chỉ dẫn rõ ràng về quy định mới)  \nNgười điều khiển xe ô tô kéo rơ moóc không có biển báo hiệu sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3315.8
+  },
+  {
+    "question": "Sử dụng còi ô tô từ 22 giờ đêm đến 5 giờ sáng trong khu đông dân cư bị phạt không?",
+    "reference": "Có. Người điều khiển xe ô tô sử dụng còi trong thời gian từ 22 giờ đến 05 giờ sáng hôm sau trong khu đông dân cư, khu vực cơ sở khám bệnh (trừ xe ưu tiên) sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi này có bị xử lý theo quy định về hoạt động kinh doanh buôn bán).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1698.2
+  },
+  {
+    "question": "Đỗ xe ô tô trên phần đường xe chạy ở ngoài đô thị nơi có lề đường rộng bị phạt bao nhiêu?",
+    "reference": "Hành vi dừng xe, đỗ xe trên phần đường xe chạy ở đoạn đường ngoài đô thị nơi có lề đường rộng sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 818.6
+  },
+  {
+    "question": "Dừng xe ô tô cách vỉa hè quá 25cm (0,25 mét) bị xử phạt thế nào?",
+    "reference": "Hành vi dừng xe không sát lề đường, vỉa hè hoặc bánh xe gần nhất cách lề đường, vỉa hè quá 0,25 mét sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
+    "prediction": "",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 172.1
+  },
+  {
+    "question": "Rời vị trí lái khi đỗ xe ô tô nhưng quên không sử dụng phanh đỗ xe bị phạt bao nhiêu?",
+    "reference": "Người điều khiển rời vị trí lái khi dừng xe nhưng không sử dụng phanh đỗ xe (hoặc biện pháp an toàn khác) sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1345.9
+  },
+  {
+    "question": "Lái ô tô dùng đèn chiếu xa (đèn pha) khi gặp xe ngược chiều bị phạt bao nhiêu?",
+    "reference": "Sử dụng đèn chiếu xa khi gặp xe ngược chiều (trừ trường hợp dải phân cách có khả năng chống chói) sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 126.9
+  },
+  {
+    "question": "Đỗ xe ô tô trên miệng cống thoát nước bị xử lý thế nào?",
+    "reference": "Hành vi đỗ xe trên miệng cống thoát nước, miệng hầm đường điện thoại, chỗ dành riêng cho xe chữa cháy lấy nước sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 968.6
+  },
+  {
+    "question": "Điều khiển xe ô tô chạy dưới tốc độ tối thiểu cho phép bị phạt bao nhiêu tiền?",
+    "reference": "Điều khiển xe chạy dưới tốc độ tối thiểu trên đoạn đường bộ có quy định tốc độ tối thiểu cho phép sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 648.3
+  },
+  {
+    "question": "Xe ô tô không gắn thẻ thu phí tự động (thẻ ETC) mà đi vào làn thu phí tự động bị phạt thế nào?",
+    "reference": "Điều khiển xe không đủ điều kiện thu phí điện tử tự động không dừng đi vào làn đường dành riêng thu phí tự động tại trạm thu phí sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 931.4
+  },
+  {
+    "question": "Lùi xe ô tô mà không quan sát hoặc không có tín hiệu lùi xe bị phạt bao nhiêu?",
+    "reference": "Hành vi lùi xe ô tô không quan sát hai bên, phía sau xe hoặc không có tín hiệu lùi xe sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình ảnh nếu cần thiết):\n\nNgười điều khiển xe ô tô lùi xe không quan sát, không có tín hiệu lùi xe sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3611.4
+  },
+  {
+    "question": "Xe ưu tiên tự ý lắp đặt thiết bị phát tín hiệu ưu tiên không đúng quy định bị xử phạt ra sao?",
+    "reference": "Xe được quyền ưu tiên lắp đặt, sử dụng thiết bị phát tín hiệu ưu tiên không đúng quy định hoặc không có giấy phép sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn rõ ràng về hành vi và mức phạt.)  \nNgười điều khiển xe ưu tiên lắp đặt thiết bị phát tín hiệu không đúng quy định sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3416.3
+  },
+  {
+    "question": "Vượt bên phải xe ô tô khác trong trường hợp không được phép bị phạt bao nhiêu tiền?",
+    "reference": "Người điều khiển xe ô tô vượt bên phải xe khác trong trường hợp không được phép sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 848.2
+  },
+  {
+    "question": "Lái xe ô tô chạy vào làn dừng xe khẩn cấp của đường cao tốc bị phạt thế nào?",
+    "reference": "Điều khiển xe chạy ở làn dừng xe khẩn cấp hoặc phần lề đường của đường cao tốc bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1337.1
+  },
+  {
+    "question": "Vừa lái xe ô tô vừa dùng tay cầm điện thoại di động bị xử phạt ra sao?",
+    "reference": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển ô tô đang di chuyển trên đường bộ sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 605.3
+  },
+  {
+    "question": "Mở cửa xe ô tô không quan sát, không bảo đảm an toàn bị phạt bao nhiêu tiền?",
+    "reference": "Hành vi mở cửa xe, để cửa xe mở không bảo đảm an toàn sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "prediction": "(Chỉ dẫn về mức phạt theo quy định mới):\nNgười điều khiển xe ô tô mở cửa xe không bảo đảm an toàn sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3304.7
+  },
+  {
+    "question": "Điều khiển xe ô tô chạy quá tốc độ quy định từ trên 20 km/h đến 35 km/h bị phạt thế nào?",
+    "reference": "Hành vi điều khiển xe ô tô chạy quá tốc độ quy định trên 20 km/h đến 35 km/h bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
+    "prediction": "(Chỉ dẫn về mức phạt):\nNgười điều khiển xe ô tô chạy quá tốc độ quy định từ trên 20 km/h đến dưới 35 km/h sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 3696.7
+  },
+  {
+    "question": "Lái xe ô tô không nhường đường cho xe ưu tiên đang đi làm nhiệm vụ bị phạt bao nhiêu?",
+    "reference": "Không nhường đường hoặc gây cản trở xe được quyền ưu tiên đang phát tín hiệu ưu tiên đi làm nhiệm vụ sẽ bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
+    "prediction": "(Chỉ dẫn rõ mức phạt theo từng loại vi phạm)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 898.5
+  },
+  {
+    "question": "Xe ô tô chạy quá tốc độ quy định trên 35 km/h bị phạt bao nhiêu tiền?",
+    "reference": "Hành vi điều khiển xe chạy quá tốc độ quy định trên 35 km/h sẽ bị phạt tiền từ 12.000.000 đồng đến 14.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 614.4
+  },
+  {
+    "question": "Gây tai nạn giao thông rồi lái xe ô tô bỏ trốn khỏi hiện trường bị xử phạt ra sao?",
+    "reference": "Người điều khiển xe ô tô gây tai nạn không dừng lại, không giữ nguyên hiện trường, bỏ trốn hoặc không trình báo sẽ bị phạt tiền từ 16.000.000 đồng đến 18.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc hình sự - Nếu có thì trả lời theo đó)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1200.9
+  },
+  {
+    "question": "Lái ô tô mà trong máu có nồng độ cồn từ 50 đến 80 miligam/100 mililít máu phạt bao nhiêu?",
+    "reference": "Điều khiển xe ô tô có nồng độ cồn vượt quá 50 mg đến 80 mg/100 ml máu (hoặc quá 0,25 mg đến 0,4 mg/1 lít khí thở) bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
+    "prediction": "(Chỉ dẫn nếu có)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 699.7
+  },
+  {
+    "question": "Xe ô tô vượt đèn đỏ tại ngã tư bị phạt bao nhiêu tiền?",
+    "reference": "Người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông (như vượt đèn đỏ) sẽ bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 861.3
+  },
+  {
+    "question": "Điều khiển xe ô tô đi ngược chiều trên đường một chiều bị phạt thế nào?",
+    "reference": "Hành vi đi ngược chiều của đường một chiều hoặc trên đường có biển Cấm đi ngược chiều đối với ô tô bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự, nếu vi phạm còn bị tịch thu phương tiện)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1297.5
+  },
+  {
+    "question": "Lái xe ô tô không chấp hành yêu cầu kiểm tra nồng độ cồn của cảnh sát giao thông phạt bao nhiêu?",
+    "reference": "Người điều khiển xe ô tô không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ sẽ bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng.",
+    "prediction": "(Chỉ dẫn về nội dung câu hỏi trước khi trả lời):\n\nNgười điều khiển xe ô tô không chấp hành yêu cầu kiểm tra nồng độ cồn, nồng độ cồn vượt quá 02 lần mức quy định sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 4415.2
+  },
+  {
+    "question": "Lái ô tô lạng lách, đánh võng trên đường bộ bị xử phạt ra sao?",
+    "reference": "Hành vi điều khiển xe ô tô lạng lách, đánh võng trên đường bộ sẽ bị phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình ảnh nếu có cần thiết)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 766.7
+  },
+  {
+    "question": "Điều khiển xe máy không đội mũ bảo hiểm bị phạt bao nhiêu tiền?",
+    "reference": "Người điều khiển xe máy không đội mũ bảo hiểm hoặc cài quai không đúng quy cách sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
+    "prediction": "(Chỉ dẫn về mức phạt theo quy định mới)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 855.6
+  },
+  {
+    "question": "Đi xe máy chở theo 2 người lớn (không thuộc diện ưu tiên) bị phạt thế nào?",
+    "reference": "Hành vi điều khiển xe máy chở theo 02 người (trừ trường hợp chở người bệnh cấp cứu, trẻ em dưới 12 tuổi, áp giải tội phạm...) bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
+    "prediction": "",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 127.3
+  },
+  {
+    "question": "Đi xe máy chở theo 3 người lớn trở lên bị phạt bao nhiêu tiền?",
+    "reference": "Hành vi điều khiển xe máy chở theo từ 03 người trở lên sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 633.4
+  },
+  {
+    "question": "Đi xe máy chạy dàn hàng ngang 3 xe trở lên bị xử phạt ra sao?",
+    "reference": "Điều khiển xe máy chạy dàn hàng ngang từ 03 xe trở lên sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự, nếu vi phạm còn bị tịch thu phương tiện)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1061.8
+  },
+  {
+    "question": "Vừa đi xe máy vừa sử dụng ô (dù) bị phạt bao nhiêu tiền?",
+    "reference": "Người đang điều khiển xe máy sử dụng ô (dù) sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 613.0
+  },
+  {
+    "question": "Cố tình điều khiển xe máy đi vào đường cao tốc bị phạt như thế nào?",
+    "reference": "Người điều khiển xe máy đi vào đường cao tốc (trừ xe phục vụ quản lý, bảo trì) sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc hình sự - Nếu có thì trả lời đó, nếu không thì trả lời về hình thức xử phạt theo quy định của pháp luật).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 2408.9
+  },
+  {
+    "question": "Lái xe máy mà có nồng độ cồn dưới 50 miligam/100 mililít máu phạt bao nhiêu?",
+    "reference": "Điều khiển xe máy có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 955.5
+  },
+  {
+    "question": "Người đi xe máy có nồng độ cồn trên 80 miligam/100 mililít máu bị xử phạt ra sao?",
+    "reference": "Điều khiển xe máy có nồng độ cồn vượt quá 80 miligam/100 mililít máu sẽ bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự, nếu vi phạm còn bị phạt tiền đối với người điều khiển):\n\nCá nhân có nồng độ cồn trên 80 miligam/100 mililít máu hoặc trên 400 miligam/100 mililít khí thở sẽ bị áp dụng hình thức phạt bổ sung là tịch thu phương tiện.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 4409.8
+  },
+  {
+    "question": "Đi xe đạp dàn hàng ngang từ 3 xe trở lên bị phạt bao nhiêu tiền?",
+    "reference": "Điều khiển xe đạp đi dàn hàng ngang từ 03 xe trở lên sẽ bị phạt tiền từ 100.000 đồng đến 200.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 643.6
+  },
+  {
+    "question": "Đi xe đạp vào ban đêm mà không có đèn hoặc báo hiệu bị xử phạt thế nào?",
+    "reference": "Điều khiển xe thô sơ (xe đạp) từ 18 giờ hôm trước đến 06 giờ hôm sau không sử dụng đèn hoặc báo hiệu sẽ bị phạt từ 100.000 đồng đến 200.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 962.5
+  },
+  {
+    "question": "Vừa đi xe đạp vừa dùng tay cầm điện thoại di động bị phạt bao nhiêu?",
+    "reference": "Người điều khiển xe đạp dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác sẽ bị phạt tiền từ 100.000 đồng đến 200.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc vi phạm hành chính)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 789.0
+  },
+  {
+    "question": "Đi xe đạp mà buông cả hai tay bị xử phạt ra sao?",
+    "reference": "Người điều khiển xe đạp buông cả hai tay sẽ bị phạt tiền từ 150.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự, nếu vi phạm còn bị tịch thu phương tiện)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1047.1
+  },
+  {
+    "question": "Người đi xe đạp vượt đèn đỏ bị phạt bao nhiêu tiền?",
+    "reference": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông (vượt đèn đỏ) đối với người đi xe đạp bị phạt tiền từ 150.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 620.8
+  },
+  {
+    "question": "Đi xe đạp lạng lách, đánh võng trên đường bị xử phạt như thế nào?",
+    "reference": "Hành vi điều khiển xe đạp lạng lách, đánh võng, đuổi nhau trên đường sẽ bị phạt tiền từ 300.000 đồng đến 400.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi và mức phạt theo quy định刑法).",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 955.3
+  },
+  {
+    "question": "Người đi bộ sang đường không đúng nơi quy định bị phạt bao nhiêu tiền?",
+    "reference": "Người đi bộ đi qua đường không đúng nơi quy định sẽ bị phạt tiền từ 150.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 720.7
+  },
+  {
+    "question": "Người đi bộ cố tình đi vào đường cao tốc bị xử phạt thế nào?",
+    "reference": "Người đi bộ đi vào đường cao tốc (trừ người phục vụ quản lý, bảo trì) sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
+    "prediction": "(Chỉ dẫn hành vi, mức phạt không bắt buộc phải chia sẻ.)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1392.7
+  },
+  {
+    "question": "Dắt trâu, bò, vật nuôi đi vào đường cao tốc bị phạt bao nhiêu?",
+    "reference": "Điều khiển, dẫn dắt vật nuôi đi vào đường cao tốc sẽ bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc vi phạm khác)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 1020.0
+  },
+  {
+    "question": "Tụ tập đông người trên đường bộ gây cản trở giao thông bị phạt thế nào?",
+    "reference": "Tập trung đông người trái phép, nằm, ngồi trên đường bộ gây cản trở giao thông bị phạt tiền từ 200.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc hình sự - Nếu có thì trả lời đó, nếu không thì trả lời về hình thức xử lý theo quy định của pháp luật cơ quan khác):\nCá nhân tụ tập đông người trên đường bộ gây cản trở giao thông sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 4844.3
+  },
+  {
+    "question": "Thanh niên đá bóng trên mặt đường bộ bị phạt bao nhiêu tiền?",
+    "reference": "Cá nhân đá bóng, đá cầu, chơi cầu lông hoặc hoạt động thể thao trái phép trên đường bộ bị phạt tiền từ 200.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự, nếu có thì thêm hình sự)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 890.6
+  },
+  {
+    "question": "Bán hàng rong trên lòng đường đô thị bị phạt bao nhiêu?",
+    "reference": "Hành vi bán hàng rong hoặc bán nhỏ lẻ trên lòng đường, vỉa hè các tuyến phố có quy định cấm bán hàng bị phạt tiền từ 200.000 đồng đến 250.000 đồng.",
+    "prediction": "(Chỉ dẫn mức phạt tối đa)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 638.2
+  },
+  {
+    "question": "Rải đinh, vật sắc nhọn trên đường bộ bị phạt như thế nào?",
+    "reference": "Hành vi rải vật sắc nhọn trên đường bộ sẽ bị phạt tiền từ 35.000.000 đồng đến 37.000.000 đồng.",
+    "prediction": "(Chỉ dẫn hình sự hoặc vi phạm hành chính)",
+    "retrieved_chunks": [],
+    "config": "B",
+    "latency_ms": 775.1
+  }
+]

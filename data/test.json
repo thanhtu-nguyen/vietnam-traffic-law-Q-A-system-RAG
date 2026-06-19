@@ -1,0 +1,502 @@
+[
+{
+"instruction": "Trẻ em dưới 10 tuổi và cao dưới 1,35 mét có được ngồi cùng hàng ghế với người lái xe ô tô không?",
+"input": "",
+"output": "Theo Luật Trật tự, an toàn giao thông đường bộ, không được cho trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét ngồi cùng hàng ghế với người lái xe, trừ loại xe ô tô chỉ có một hàng ghế."
+},
+{
+"instruction": "Người lái xe bắt buộc phải bật đèn chiếu sáng phía trước trong khung giờ nào?",
+"input": "",
+"output": "Người lái xe phải bật đèn chiếu sáng phía trước từ 18 giờ ngày hôm trước đến 06 giờ sáng ngày hôm sau, hoặc khi có sương mù, trời mưa, thời tiết xấu làm hạn chế tầm nhìn."
+},
+{
+"instruction": "Trẻ em dưới 7 tuổi khi đi qua đường cần có người lớn đi kèm không?",
+"input": "",
+"output": "Có. Trẻ em dưới 07 tuổi khi đi qua đường bắt buộc phải có người lớn dẫn dắt để bảo đảm an toàn."
+},
+{
+"instruction": "Quỹ điểm của giấy phép lái xe bao gồm bao nhiêu điểm?",
+"input": "",
+"output": "Quỹ điểm của giấy phép lái xe dùng để quản lý việc chấp hành pháp luật của người lái xe bao gồm 12 điểm."
+},
+{
+"instruction": "Trong trường hợp giấy phép lái xe bị trừ điểm, sau bao lâu thì được phục hồi đủ 12 điểm?",
+"input": "",
+"output": "Giấy phép lái xe chưa bị trừ hết điểm và không bị trừ thêm điểm trong thời hạn 12 tháng kể từ ngày bị trừ điểm gần nhất thì được phục hồi đủ 12 điểm."
+},
+{
+"instruction": "Độ tuổi tối thiểu để được điều khiển xe gắn máy tham gia giao thông là bao nhiêu?",
+"input": "",
+"output": "Theo quy định, người đủ 16 tuổi trở lên được điều khiển xe gắn máy."
+},
+{
+"instruction": "Đoàn xe tang có thuộc diện xe ưu tiên không?",
+"input": "",
+"output": "Có, đoàn xe tang thuộc một trong các nhóm phương tiện được hưởng quyền ưu tiên khi tham gia giao thông."
+},
+{
+"instruction": "Có được phép lùi xe trong hầm đường bộ không?",
+"input": "",
+"output": "Không. Luật nghiêm cấm hoàn toàn hành vi lùi xe, quay đầu xe, vượt xe trong hầm đường bộ."
+},
+{
+"instruction": "Việc sử dụng còi xe trong khu đông dân cư bị cấm vào khoảng thời gian nào?",
+"input": "",
+"output": "Nghiêm cấm sử dụng còi trong thời gian từ 22 giờ ngày hôm trước đến 05 giờ ngày hôm sau trong khu đông dân cư, trừ các xe ưu tiên theo quy định."
+},
+{
+"instruction": "Người trúng đấu giá biển số xe ô tô có được bán lại biển số đó cho người khác không?",
+"input": "",
+"output": "Không được chuyển nhượng độc lập biển số trúng đấu giá. Chỉ được phép chuyển nhượng, tặng cho, để thừa kế xe gắn liền với biển số trúng đấu giá đó."
+},
+{
+"instruction": "Độ tuổi tối thiểu để được cấp giấy phép lái xe hạng B là bao nhiêu?",
+"input": "",
+"output": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng B."
+},
+{
+"instruction": "Người điều khiển phương tiện có được phép uống rượu bia rồi lái xe không?",
+"input": "",
+"output": "Tuyệt đối không. Pháp luật nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông mà trong máu hoặc hơi thở có nồng độ cồn."
+},
+{
+"instruction": "Hành vi giao xe cho người chưa có bằng lái tham gia giao thông có bị cấm không?",
+"input": "",
+"output": "Có. Nghiêm cấm việc giao xe cơ giới, xe máy chuyên dùng cho người không đủ điều kiện theo quy định của pháp luật để điều khiển."
+},
+{
+"instruction": "Tài xế ô tô có được phép dùng tay cầm điện thoại khi xe đang chạy không?",
+"input": "",
+"output": "Không. Nghiêm cấm hành vi dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện đang di chuyển trên đường."
+},
+{
+"instruction": "Khi Cảnh sát giao thông giơ tay phải thẳng đứng, người tham gia giao thông phải làm gì?",
+"input": "",
+"output": "Đó là hiệu lệnh báo hiệu cho người tham gia giao thông ở tất cả các hướng đều phải dừng lại."
+},
+{
+"instruction": "Người đi đường khi phát hiện tai nạn giao thông có trách nhiệm gì?",
+"input": "",
+"output": "Người đi qua nơi xảy ra tai nạn có trách nhiệm tham gia giúp đỡ, bảo vệ hiện trường và chở người bị thương đi cấp cứu."
+},
+{
+"instruction": "Xe ô tô kinh doanh vận tải hành khách bắt buộc phải lắp đặt thiết bị gì?",
+"input": "",
+"output": "Xe ô tô kinh doanh vận tải bắt buộc phải lắp đặt thiết bị giám sát hành trình theo quy định của pháp luật."
+},
+{
+"instruction": "Theo Luật Đường bộ, hoạt động đường bộ bao gồm những lĩnh vực nào?",
+"input": "",
+"output": "Bao gồm các hoạt động về quy hoạch, đầu tư, xây dựng, quản lý, sử dụng, vận hành, khai thác, bảo trì, bảo vệ kết cấu hạ tầng đường bộ và vận tải đường bộ."
+},
+{
+"instruction": "Hành lang an toàn đường bộ có chức năng gì?",
+"input": "",
+"output": "Hành lang an toàn đường bộ là dải đất dọc hai bên để bảo vệ, bảo trì đường bộ, bảo đảm an toàn giao thông, tầm nhìn xe chạy và hạn chế ảnh hưởng môi trường."
+},
+{
+"instruction": "Quốc lộ là loại đường phục vụ mục đích gì?",
+"input": "",
+"output": "Quốc lộ là đường nối Thủ đô với trung tâm hành chính tỉnh, nối các tỉnh với nhau, hoặc đường có vị trí quan trọng đối với phát triển kinh tế, quốc phòng, an ninh khu vực."
+},
+{
+"instruction": "Đất dành cho kết cấu hạ tầng đường bộ bao gồm những loại đất nào?",
+"input": "",
+"output": "Bao gồm: đất của đường bộ; hành lang an toàn đường bộ; đất để xây dựng bến xe, bãi đỗ xe, trạm dừng nghỉ và các công trình phụ trợ."
+},
+{
+"instruction": "Nguyên tắc đặt tên cho đường bộ ưu tiên những đối tượng nào?",
+"input": "",
+"output": "Tên đường bộ được đặt theo tên danh nhân, người có công với đất nước, tên di tích, sự kiện lịch sử, văn hóa, tên địa danh hoặc theo tập quán."
+},
+{
+"instruction": "Đường giao thông nông thôn (đường xã, đường thôn) có bắt buộc phải đặt tên và số hiệu không?",
+"input": "",
+"output": "Theo quy định, không bắt buộc phải đặt tên và số hiệu đối với đường xã, đường thôn, đường nội bộ và đường chuyên dùng."
+},
+{
+"instruction": "Tải trọng khai thác của đường bộ là gì?",
+"input": "",
+"output": "Là khả năng chịu tải của đường bộ cho phép các phương tiện lưu thông nhằm bảo đảm khai thác an toàn và duy trì tuổi thọ công trình."
+},
+{
+"instruction": "Công tác sửa chữa đột xuất đường bộ nhằm mục đích gì?",
+"input": "",
+"output": "Sửa chữa đột xuất nhằm khắc phục các hư hỏng, xuống cấp phát sinh trong quá trình khai thác hoặc khắc phục các điểm đen, điểm tiềm ẩn tai nạn giao thông."
+},
+{
+"instruction": "Thanh toán phí sử dụng đường bộ cao tốc được thực hiện theo hình thức nào?",
+"input": "",
+"output": "Phải thực hiện thanh toán tiền sử dụng đường bộ trên đường cao tốc theo hình thức điện tử không dừng."
+},
+{
+"instruction": "Mục đích xây dựng đường gom là gì?",
+"input": "",
+"output": "Đường gom dùng để gom hệ thống giao thông nội bộ của các khu dân cư, công nghiệp, đô thị vào đường chính hoặc đường nhánh trước khi đấu nối vào đường chính."
+},
+{
+"instruction": "Hành vi lấn chiếm, xây dựng nhà ở trong hành lang an toàn đường bộ bị xử lý thế nào?",
+"input": "",
+"output": "Luật Đường bộ nghiêm cấm hoàn toàn hành vi lấn, chiếm, sử dụng hoặc xây dựng công trình trái phép trong phạm vi bảo vệ kết cấu hạ tầng đường bộ."
+},
+{
+"instruction": "Phạm vi đất bảo vệ, bảo trì đối với cầu vượt, cầu cạn được xác định từ đâu?",
+"input": "",
+"output": "Được xác định từ mép ngoài của móng các hạng mục mố, trụ và mép ngoài của kết cấu cầu trở ra hai bên."
+},
+{
+"instruction": "Khoảng cách an toàn tối thiểu theo phương thẳng đứng đối với đường dây viễn thông bắc ngang đường là bao nhiêu?",
+"input": "",
+"output": "Khoảng cách an toàn trên không không được nhỏ hơn 5,5 mét tính từ điểm thấp nhất của dây cáp tới mặt đường bộ."
+},
+{
+"instruction": "Việc lắp đặt biển quảng cáo dọc đường bộ có cần xin cấp phép không?",
+"input": "",
+"output": "Có. Việc xây dựng, lắp đặt biển quảng cáo trong hành lang an toàn đường bộ phải được cơ quan quản lý đường bộ chấp thuận bằng văn bản."
+},
+{
+"instruction": "Đường chuyên dùng là loại đường được quy định như thế nào?",
+"input": "",
+"output": "Đường chuyên dùng là đường chuyên phục vụ giao thông nội bộ hoặc cho một/một số cơ quan, tổ chức, cá nhân cụ thể."
+},
+{
+"instruction": "Hầm cứu nạn trên đường đèo dốc có được dùng để lưu thông hàng ngày không?",
+"input": "",
+"output": "Không. Hầm cứu nạn chỉ phục vụ mục đích thoát hiểm, cứu nạn và bảo trì, không dùng để lưu thông phương tiện."
+},
+{
+"instruction": "Đường bên trên đường bộ có tác dụng gì?",
+"input": "",
+"output": "Đường bên được xây dựng cạnh đường chính để ngăn cách giao thông khu vực hai bên đường với đường chính, hạn chế xung đột giao thông."
+},
+{
+"instruction": "Theo QCVN 41:2019, thứ tự ưu tiên chấp hành hệ thống báo hiệu giao thông là gì?",
+"input": "",
+"output": "Thứ tự ưu tiên từ cao xuống thấp: Hiệu lệnh người điều khiển giao thông -> Tín hiệu đèn -> Biển báo hiệu -> Vạch kẻ đường và dấu hiệu khác."
+},
+{
+"instruction": "Nếu biển báo cố định và biển báo tạm thời mâu thuẫn nhau thì tuân theo biển nào?",
+"input": "",
+"output": "Người tham gia giao thông bắt buộc phải tuân theo hiệu lệnh của biển báo hiệu tạm thời."
+},
+{
+"instruction": "Tín hiệu đèn giao thông màu vàng nhấp nháy liên tục báo hiệu điều gì?",
+"input": "",
+"output": "Báo hiệu phương tiện được phép đi nhưng phải chú ý quan sát, giảm tốc độ và nhường đường cho người đi bộ hoặc các phương tiện khác."
+},
+{
+"instruction": "Đèn tín hiệu giao thông hình chữ thập màu đỏ mang ý nghĩa gì?",
+"input": "",
+"output": "Báo hiệu cấm các phương tiện đi vào phần đường hoặc làn đường có bố trí đèn tín hiệu chữ thập đó."
+},
+{
+"instruction": "Biển báo cấm có đặc điểm nhận diện chung như thế nào?",
+"input": "",
+"output": "Thường có hình tròn, viền màu đỏ, nền màu trắng, trên nền có hình vẽ hoặc chữ màu đen thể hiện nội dung bị cấm."
+},
+{
+"instruction": "Biển báo cấm rẽ trái có đồng thời cấm phương tiện quay đầu xe không?",
+"input": "",
+"output": "Theo quy chuẩn QCVN 41:2019, biển cấm rẽ trái không cấm hành vi quay đầu xe."
+},
+{
+"instruction": "Biển báo cấm đỗ xe có hiệu lực cấm tài xế dừng xe không?",
+"input": "",
+"output": "Không. Biển cấm đỗ xe chỉ cấm hành vi đỗ xe (dừng thời gian dài), phương tiện vẫn được phép dừng xe tạm thời."
+},
+{
+"instruction": "Đặc điểm chung của nhóm biển báo nguy hiểm và cảnh báo là gì?",
+"input": "",
+"output": "Là các biển có hình tam giác đều, viền màu đỏ, nền màu vàng, trên mặt biển có hình vẽ màu đen mô tả sự việc nguy hiểm."
+},
+{
+"instruction": "Biển báo giao nhau với đường ưu tiên có hình dạng đặc biệt thế nào?",
+"input": "",
+"output": "Là biển báo nguy hiểm nhưng có hình tam giác ngược (đỉnh tam giác quay xuống dưới)."
+},
+{
+"instruction": "Nhóm biển hiệu lệnh có hình thức nhận diện ra sao?",
+"input": "",
+"output": "Biển hiệu lệnh có hình tròn, nền màu xanh lam, trên biển có hình vẽ màu trắng nhằm báo hiệu các hiệu lệnh bắt buộc thi hành."
+},
+{
+"instruction": "Đặc điểm nhận diện chung của biển chỉ dẫn đường bộ là gì?",
+"input": "",
+"output": "Biển chỉ dẫn thường có hình chữ nhật hoặc hình vuông, nền màu xanh lam, hình vẽ hoặc chữ viết màu trắng."
+},
+{
+"instruction": "Vạch kẻ đường màu vàng liền nét dùng để làm gì?",
+"input": "",
+"output": "Dùng để phân chia hai chiều xe chạy ngược chiều nhau trên đường; phương tiện không được đè lên vạch hoặc lấn sang làn ngược chiều."
+},
+{
+"instruction": "Vạch kẻ đường màu trắng nét đứt có ý nghĩa gì?",
+"input": "",
+"output": "Dùng để phân chia các làn xe chạy cùng chiều; phương tiện được phép đè vạch để chuyển làn khi an toàn."
+},
+{
+"instruction": "Vạch kẻ kiểu mắt võng màu vàng tại ngã tư yêu cầu lái xe tuân thủ điều gì?",
+"input": "",
+"output": "Báo hiệu khu vực ngã tư không được phép dừng xe, nhằm tránh tình trạng ùn tắc giao thông cục bộ."
+},
+{
+"instruction": "Biển báo khoảng cách đến lối ra trên đường cao tốc thường đặt ở những cự ly nào?",
+"input": "",
+"output": "Thường được đặt để báo trước lối ra ở các cự ly 2 km, 1 km và 500 mét."
+},
+{
+"instruction": "Chữ số phần trăm (%) ghi trên biển cảnh báo dốc xuống nguy hiểm thể hiện thông số gì?",
+"input": "",
+"output": "Thể hiện độ dốc thực tế tính bằng phần trăm của đoạn đường dốc nguy hiểm đó để lái xe điều chỉnh tốc độ, hộp số."
+},
+{
+"instruction": "Lái xe ô tô không thắt dây an toàn khi chạy trên đường phạt bao nhiêu tiền?",
+"input": "",
+"output": "Theo quy định, người điều khiển xe ô tô không thắt dây đai an toàn khi chạy trên đường sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Chở người trên xe ô tô không thắt dây an toàn thì bị phạt thế nào?",
+"input": "",
+"output": "Hành vi chở người trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai) khi xe đang chạy sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Lái ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị xử phạt ra sao?",
+"input": "",
+"output": "Người điều khiển xe ô tô chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Lái xe ô tô mà lùi xe trong hầm đường bộ thì bị phạt bao nhiêu?",
+"input": "",
+"output": "Hành vi lùi xe ô tô trong hầm đường bộ sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Hành vi quay đầu xe ô tô trong hầm đường bộ bị phạt như thế nào?",
+"input": "",
+"output": "Người điều khiển xe ô tô thực hiện hành vi quay đầu xe trong hầm đường bộ sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Ô tô kéo rơ moóc mà không gắn biển báo hiệu thì mức phạt là bao nhiêu?",
+"input": "",
+"output": "Hành vi điều khiển xe kéo rơ moóc không có biển báo hiệu theo quy định sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng."
+},
+{
+"instruction": "Sử dụng còi ô tô từ 22 giờ đêm đến 5 giờ sáng trong khu đông dân cư bị phạt không?",
+"input": "",
+"output": "Có. Người điều khiển xe ô tô sử dụng còi trong thời gian từ 22 giờ đến 05 giờ sáng hôm sau trong khu đông dân cư, khu vực cơ sở khám bệnh (trừ xe ưu tiên) sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng."
+},
+{
+"instruction": "Đỗ xe ô tô trên phần đường xe chạy ở ngoài đô thị nơi có lề đường rộng bị phạt bao nhiêu?",
+"input": "",
+"output": "Hành vi dừng xe, đỗ xe trên phần đường xe chạy ở đoạn đường ngoài đô thị nơi có lề đường rộng sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng."
+},
+{
+"instruction": "Dừng xe ô tô cách vỉa hè quá 25cm (0,25 mét) bị xử phạt thế nào?",
+"input": "",
+"output": "Hành vi dừng xe không sát lề đường, vỉa hè hoặc bánh xe gần nhất cách lề đường, vỉa hè quá 0,25 mét sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng."
+},
+{
+"instruction": "Rời vị trí lái khi đỗ xe ô tô nhưng quên không sử dụng phanh đỗ xe bị phạt bao nhiêu?",
+"input": "",
+"output": "Người điều khiển rời vị trí lái khi dừng xe nhưng không sử dụng phanh đỗ xe (hoặc biện pháp an toàn khác) sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng."
+},
+{
+"instruction": "Lái ô tô dùng đèn chiếu xa (đèn pha) khi gặp xe ngược chiều bị phạt bao nhiêu?",
+"input": "",
+"output": "Sử dụng đèn chiếu xa khi gặp xe ngược chiều (trừ trường hợp dải phân cách có khả năng chống chói) sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Đỗ xe ô tô trên miệng cống thoát nước bị xử lý thế nào?",
+"input": "",
+"output": "Hành vi đỗ xe trên miệng cống thoát nước, miệng hầm đường điện thoại, chỗ dành riêng cho xe chữa cháy lấy nước sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Điều khiển xe ô tô chạy dưới tốc độ tối thiểu cho phép bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Điều khiển xe chạy dưới tốc độ tối thiểu trên đoạn đường bộ có quy định tốc độ tối thiểu cho phép sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Xe ô tô không gắn thẻ thu phí tự động (thẻ ETC) mà đi vào làn thu phí tự động bị phạt thế nào?",
+"input": "",
+"output": "Điều khiển xe không đủ điều kiện thu phí điện tử tự động không dừng đi vào làn đường dành riêng thu phí tự động tại trạm thu phí sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Lùi xe ô tô mà không quan sát hoặc không có tín hiệu lùi xe bị phạt bao nhiêu?",
+"input": "",
+"output": "Hành vi lùi xe ô tô không quan sát hai bên, phía sau xe hoặc không có tín hiệu lùi xe sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Xe ưu tiên tự ý lắp đặt thiết bị phát tín hiệu ưu tiên không đúng quy định bị xử phạt ra sao?",
+"input": "",
+"output": "Xe được quyền ưu tiên lắp đặt, sử dụng thiết bị phát tín hiệu ưu tiên không đúng quy định hoặc không có giấy phép sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Vượt bên phải xe ô tô khác trong trường hợp không được phép bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Người điều khiển xe ô tô vượt bên phải xe khác trong trường hợp không được phép sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+},
+{
+"instruction": "Lái xe ô tô chạy vào làn dừng xe khẩn cấp của đường cao tốc bị phạt thế nào?",
+"input": "",
+"output": "Điều khiển xe chạy ở làn dừng xe khẩn cấp hoặc phần lề đường của đường cao tốc bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+},
+{
+"instruction": "Vừa lái xe ô tô vừa dùng tay cầm điện thoại di động bị xử phạt ra sao?",
+"input": "",
+"output": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển ô tô đang di chuyển trên đường bộ sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+},
+{
+"instruction": "Mở cửa xe ô tô không quan sát, không bảo đảm an toàn bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Hành vi mở cửa xe, để cửa xe mở không bảo đảm an toàn sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+},
+{
+"instruction": "Điều khiển xe ô tô chạy quá tốc độ quy định từ trên 20 km/h đến 35 km/h bị phạt thế nào?",
+"input": "",
+"output": "Hành vi điều khiển xe ô tô chạy quá tốc độ quy định trên 20 km/h đến 35 km/h bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng."
+},
+{
+"instruction": "Lái xe ô tô không nhường đường cho xe ưu tiên đang đi làm nhiệm vụ bị phạt bao nhiêu?",
+"input": "",
+"output": "Không nhường đường hoặc gây cản trở xe được quyền ưu tiên đang phát tín hiệu ưu tiên đi làm nhiệm vụ sẽ bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng."
+},
+{
+"instruction": "Xe ô tô chạy quá tốc độ quy định trên 35 km/h bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Hành vi điều khiển xe chạy quá tốc độ quy định trên 35 km/h sẽ bị phạt tiền từ 12.000.000 đồng đến 14.000.000 đồng."
+},
+{
+"instruction": "Gây tai nạn giao thông rồi lái xe ô tô bỏ trốn khỏi hiện trường bị xử phạt ra sao?",
+"input": "",
+"output": "Người điều khiển xe ô tô gây tai nạn không dừng lại, không giữ nguyên hiện trường, bỏ trốn hoặc không trình báo sẽ bị phạt tiền từ 16.000.000 đồng đến 18.000.000 đồng."
+},
+{
+"instruction": "Lái ô tô mà trong máu có nồng độ cồn từ 50 đến 80 miligam/100 mililít máu phạt bao nhiêu?",
+"input": "",
+"output": "Điều khiển xe ô tô có nồng độ cồn vượt quá 50 mg đến 80 mg/100 ml máu (hoặc quá 0,25 mg đến 0,4 mg/1 lít khí thở) bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng."
+},
+{
+"instruction": "Xe ô tô vượt đèn đỏ tại ngã tư bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông (như vượt đèn đỏ) sẽ bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng."
+},
+{
+"instruction": "Điều khiển xe ô tô đi ngược chiều trên đường một chiều bị phạt thế nào?",
+"input": "",
+"output": "Hành vi đi ngược chiều của đường một chiều hoặc trên đường có biển Cấm đi ngược chiều đối với ô tô bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng."
+},
+{
+"instruction": "Lái xe ô tô không chấp hành yêu cầu kiểm tra nồng độ cồn của cảnh sát giao thông phạt bao nhiêu?",
+"input": "",
+"output": "Người điều khiển xe ô tô không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ sẽ bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng."
+},
+{
+"instruction": "Lái ô tô lạng lách, đánh võng trên đường bộ bị xử phạt ra sao?",
+"input": "",
+"output": "Hành vi điều khiển xe ô tô lạng lách, đánh võng trên đường bộ sẽ bị phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng."
+},
+{
+"instruction": "Điều khiển xe máy không đội mũ bảo hiểm bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Người điều khiển xe máy không đội mũ bảo hiểm hoặc cài quai không đúng quy cách sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng."
+},
+{
+"instruction": "Đi xe máy chở theo 2 người lớn (không thuộc diện ưu tiên) bị phạt thế nào?",
+"input": "",
+"output": "Hành vi điều khiển xe máy chở theo 02 người (trừ trường hợp chở người bệnh cấp cứu, trẻ em dưới 12 tuổi, áp giải tội phạm...) bị phạt tiền từ 400.000 đồng đến 600.000 đồng."
+},
+{
+"instruction": "Đi xe máy chở theo 3 người lớn trở lên bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Hành vi điều khiển xe máy chở theo từ 03 người trở lên sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng."
+},
+{
+"instruction": "Đi xe máy chạy dàn hàng ngang 3 xe trở lên bị xử phạt ra sao?",
+"input": "",
+"output": "Điều khiển xe máy chạy dàn hàng ngang từ 03 xe trở lên sẽ bị phạt tiền từ 600.000 đồng đến 800.000 đồng."
+},
+{
+"instruction": "Vừa đi xe máy vừa sử dụng ô (dù) bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Người đang điều khiển xe máy sử dụng ô (dù) sẽ bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+},
+{
+"instruction": "Cố tình điều khiển xe máy đi vào đường cao tốc bị phạt như thế nào?",
+"input": "",
+"output": "Người điều khiển xe máy đi vào đường cao tốc (trừ xe phục vụ quản lý, bảo trì) sẽ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+},
+{
+"instruction": "Lái xe máy mà có nồng độ cồn dưới 50 miligam/100 mililít máu phạt bao nhiêu?",
+"input": "",
+"output": "Điều khiển xe máy có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu sẽ bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng."
+},
+{
+"instruction": "Người đi xe máy có nồng độ cồn trên 80 miligam/100 mililít máu bị xử phạt ra sao?",
+"input": "",
+"output": "Điều khiển xe máy có nồng độ cồn vượt quá 80 miligam/100 mililít máu sẽ bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng."
+},
+{
+"instruction": "Đi xe đạp dàn hàng ngang từ 3 xe trở lên bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Điều khiển xe đạp đi dàn hàng ngang từ 03 xe trở lên sẽ bị phạt tiền từ 100.000 đồng đến 200.000 đồng."
+},
+{
+"instruction": "Đi xe đạp vào ban đêm mà không có đèn hoặc báo hiệu bị xử phạt thế nào?",
+"input": "",
+"output": "Điều khiển xe thô sơ (xe đạp) từ 18 giờ hôm trước đến 06 giờ hôm sau không sử dụng đèn hoặc báo hiệu sẽ bị phạt từ 100.000 đồng đến 200.000 đồng."
+},
+{
+"instruction": "Vừa đi xe đạp vừa dùng tay cầm điện thoại di động bị phạt bao nhiêu?",
+"input": "",
+"output": "Người điều khiển xe đạp dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác sẽ bị phạt tiền từ 100.000 đồng đến 200.000 đồng."
+},
+{
+"instruction": "Đi xe đạp mà buông cả hai tay bị xử phạt ra sao?",
+"input": "",
+"output": "Người điều khiển xe đạp buông cả hai tay sẽ bị phạt tiền từ 150.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Người đi xe đạp vượt đèn đỏ bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông (vượt đèn đỏ) đối với người đi xe đạp bị phạt tiền từ 150.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Đi xe đạp lạng lách, đánh võng trên đường bị xử phạt như thế nào?",
+"input": "",
+"output": "Hành vi điều khiển xe đạp lạng lách, đánh võng, đuổi nhau trên đường sẽ bị phạt tiền từ 300.000 đồng đến 400.000 đồng."
+},
+{
+"instruction": "Người đi bộ sang đường không đúng nơi quy định bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Người đi bộ đi qua đường không đúng nơi quy định sẽ bị phạt tiền từ 150.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Người đi bộ cố tình đi vào đường cao tốc bị xử phạt thế nào?",
+"input": "",
+"output": "Người đi bộ đi vào đường cao tốc (trừ người phục vụ quản lý, bảo trì) sẽ bị phạt tiền từ 400.000 đồng đến 600.000 đồng."
+},
+{
+"instruction": "Dắt trâu, bò, vật nuôi đi vào đường cao tốc bị phạt bao nhiêu?",
+"input": "",
+"output": "Điều khiển, dẫn dắt vật nuôi đi vào đường cao tốc sẽ bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng."
+},
+{
+"instruction": "Tụ tập đông người trên đường bộ gây cản trở giao thông bị phạt thế nào?",
+"input": "",
+"output": "Tập trung đông người trái phép, nằm, ngồi trên đường bộ gây cản trở giao thông bị phạt tiền từ 200.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Thanh niên đá bóng trên mặt đường bộ bị phạt bao nhiêu tiền?",
+"input": "",
+"output": "Cá nhân đá bóng, đá cầu, chơi cầu lông hoặc hoạt động thể thao trái phép trên đường bộ bị phạt tiền từ 200.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Bán hàng rong trên lòng đường đô thị bị phạt bao nhiêu?",
+"input": "",
+"output": "Hành vi bán hàng rong hoặc bán nhỏ lẻ trên lòng đường, vỉa hè các tuyến phố có quy định cấm bán hàng bị phạt tiền từ 200.000 đồng đến 250.000 đồng."
+},
+{
+"instruction": "Rải đinh, vật sắc nhọn trên đường bộ bị phạt như thế nào?",
+"input": "",
+"output": "Hành vi rải vật sắc nhọn trên đường bộ sẽ bị phạt tiền từ 35.000.000 đồng đến 37.000.000 đồng."
+}
+]
